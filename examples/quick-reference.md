@@ -4,6 +4,7 @@
 - **[Design Patterns Quick Guide](design-patterns-quick-guide.md)** - Complete pattern reference
 - **[Data Structures Quick Guide](data-structures-quick-guide.md)** - Collection selection guide  
 - **[Comparators, hashCode & toString](comparators-hashcode-tostring.md)** - Implementation details
+- **[Java Keywords Guide](java-keywords-guide.md)** - volatile, final, static, atomic, etc.
 
 ## 🚀 Most Common Patterns in Machine Coding
 
@@ -267,6 +268,35 @@ public String toString() {
 ```
 
 **For detailed implementation, see [Comparators, hashCode & toString](comparators-hashcode-tostring.md)**
+
+## 🔑 Essential Java Keywords
+
+### Quick Reference
+```java
+// Thread safety
+private volatile boolean flag = true;
+private final AtomicInteger counter = new AtomicInteger(0);
+
+// Immutability
+private final String id;
+private final List<String> items = Collections.unmodifiableList(list);
+
+// Class-level members
+public static final String CONSTANT = "value";
+public static User createUser(String name) { return new User(name); }
+
+// Thread synchronization
+public synchronized void update() { /* thread-safe */ }
+synchronized (lock) { /* critical section */ }
+
+// Serialization control
+private transient String password; // Won't be serialized
+
+// Type safety
+public enum Status { ACTIVE, INACTIVE, PENDING }
+```
+
+**For complete keywords guide, see [Java Keywords Guide](java-keywords-guide.md)**
 
 ## ⚡ Quick Implementation Checklist
 
