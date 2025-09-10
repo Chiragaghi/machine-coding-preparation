@@ -382,7 +382,7 @@ class SplitwiseApp {
 }
 
 // Main class for testing
-public class SplitwiseApp {
+public class SplitwiseAppMain {
     public static void main(String[] args) {
         SplitwiseApp app = new SplitwiseApp();
         
