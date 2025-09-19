@@ -1,14 +1,9 @@
-
-import *;
-import Speciality;
-import impl.EarliestSlotStrategy;
-
-import java.time.LocalDateTime;
 import java.util.*;
-import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.CopyOnWriteArrayList;
+import java.time.*;
+import java.util.concurrent.*;
 import java.util.concurrent.locks.ReentrantLock;
 import java.util.stream.Collectors;
+
 
 public class AppointmentManager {
 

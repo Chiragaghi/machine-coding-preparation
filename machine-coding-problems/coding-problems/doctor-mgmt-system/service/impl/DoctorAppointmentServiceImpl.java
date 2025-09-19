@@ -1,15 +1,12 @@
-
-import Doctor;
-import Slot;
-import Speciality;
-import AppointmentManager;
-import DoctorAppointmentService;
-
-import java.time.LocalDateTime;
 import java.util.*;
-import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.CopyOnWriteArrayList;
-import Appointment;
+import java.time.*;
+import java.util.concurrent.*;
+import java.util.stream.Collectors;
+import java.util.*;
+import java.time.*;
+import java.util.concurrent.*;
+
+
 
 public class DoctorAppointmentServiceImpl implements DoctorAppointmentService {
 

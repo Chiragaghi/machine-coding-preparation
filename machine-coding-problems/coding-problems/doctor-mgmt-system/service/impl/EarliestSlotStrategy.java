@@ -1,12 +1,13 @@
+import java.util.*;
+import java.time.*;
+import java.util.concurrent.*;
+import java.util.stream.Collectors;
+import java.util.*;
+import java.time.*;
+import java.util.concurrent.*;
 
-import *;
-import Speciality;
-import AppointmentManager;
-import DoctorAssignmentStrategy;
+// Fixed import
 
-import java.time.LocalDateTime;
-import java.util.List;
-import java.util.TreeSet;
 
 public class EarliestSlotStrategy implements DoctorAssignmentStrategy {
 

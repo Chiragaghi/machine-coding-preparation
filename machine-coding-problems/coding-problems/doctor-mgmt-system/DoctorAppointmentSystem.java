@@ -1,15 +1,9 @@
+import java.util.*;
+import java.time.*;
+import java.util.concurrent.*;
+import java.util.stream.Collectors;
 
-import Appointment;
-import Slot;
-import Speciality;
-import DoctorAppointmentService;
-import impl.DoctorAppointmentServiceImpl;
 
-import java.time.LocalDate;
-import java.time.LocalDateTime;
-import java.time.LocalTime;
-import java.util.List;
-import java.util.Map;
 
 public class DoctorAppointmentSystem {
 

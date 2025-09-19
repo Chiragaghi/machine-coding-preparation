@@ -12,45 +12,33 @@ Each problem is organized in its own subfolder with:
 
 ## Problems
 
-### 1. URL Shortener (TinyURL)
-- **Problem**: Design a URL shortening service like TinyURL
-- **Key Components**: URL encoding/decoding, database design, caching, analytics
-- **Technologies**: Java, Spring Boot, Redis, MySQL
+### General System Design
+1. **URL Shortener (TinyURL)** - URL shortening service with analytics
+2. **Chat System (WhatsApp/Slack)** - Real-time messaging platform
+3. **Social Media Feed (Twitter/Instagram)** - Content feed and timeline system
+4. **Video Streaming (YouTube/Netflix)** - Video platform with CDN and recommendations
+5. **E-commerce Platform (Amazon)** - Online marketplace with inventory management
+6. **Search Engine (Google)** - Web search with crawling and ranking
+7. **Ride Sharing (Uber/Lyft)** - Real-time matching and GPS tracking
+8. **File Storage (Google Drive/Dropbox)** - Cloud storage with sync and sharing
 
-### 2. Chat System (WhatsApp/Slack)
-- **Problem**: Design a real-time chat system
-- **Key Components**: WebSocket connections, message queuing, user management, group chats
-- **Technologies**: Java, Spring WebSocket, RabbitMQ, MongoDB
+### Payment Systems
+9. **Payment Gateway** - Multi-processor payment gateway with fraud detection
+10. **Payment Methods** - Flexible payment methods management with tokenization
+11. **Digital Wallet** - Comprehensive wallet system with P2P transfers
+12. **Payment Processing** - High-performance transaction processing system
+13. **Payment Security** - PCI DSS compliant security with encryption
+14. **Payment Reconciliation** - Multi-processor transaction matching system
+15. **Payment Fraud Detection** - Real-time ML-based fraud prevention system
 
-### 3. Social Media Feed (Twitter/Instagram)
-- **Problem**: Design a social media feed system
-- **Key Components**: Timeline generation, follow relationships, content ranking
-- **Technologies**: Java, Spring Boot, Redis, Cassandra
-
-### 4. Video Streaming (YouTube/Netflix)
-- **Problem**: Design a video streaming platform
-- **Key Components**: CDN, video encoding, recommendation system, user management
-- **Technologies**: Java, Spring Boot, AWS S3, ElasticSearch
-
-### 5. E-commerce Platform (Amazon)
-- **Problem**: Design an e-commerce platform
-- **Key Components**: Product catalog, shopping cart, payment processing, inventory management
-- **Technologies**: Java, Spring Boot, PostgreSQL, Redis
-
-### 6. Search Engine (Google)
-- **Problem**: Design a web search engine
-- **Key Components**: Web crawling, indexing, ranking algorithms, distributed systems
-- **Technologies**: Java, Spring Boot, ElasticSearch, Kafka
-
-### 7. Ride Sharing (Uber/Lyft)
-- **Problem**: Design a ride-sharing platform
-- **Key Components**: Real-time matching, GPS tracking, payment processing, driver management
-- **Technologies**: Java, Spring Boot, WebSocket, PostgreSQL
-
-### 8. File Storage (Google Drive/Dropbox)
-- **Problem**: Design a cloud file storage system
-- **Key Components**: File upload/download, versioning, sharing, synchronization
-- **Technologies**: Java, Spring Boot, AWS S3, PostgreSQL
+### Other Systems
+16. **Notification/Webhook Dispatcher** - Multi-channel notification system
+17. **In-memory DB/Cache** - Distributed caching and data store
+18. **Rating/Review System** - Spam-resistant review platform
+19. **Job Scheduler** - Distributed job scheduling system
+20. **A/B Testing/Experimentation** - Statistical experimentation platform
+21. **Trending Topics/Feed Service** - Real-time content feed system
+22. **Expense Split Service** - Group expense management system
 
 ## Getting Started
 
